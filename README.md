@@ -27,8 +27,7 @@ I love working on real-world projects, exploring smart contracts, and learning n
 📫 Contact Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/almutasim-alwali-206b00414/)  
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](almutasimalwalihp@gmail.com)  
-
+[![Email](https://img.shields.io/badge/Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:almutasimalwalihp@gmail.com?subject=Contact%20Me)
 ---
 
 📈 GitHub Stats
