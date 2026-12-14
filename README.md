@@ -37,6 +37,7 @@ I love working on real-world projects, exploring smart contracts, and learning n
 ---
 
 💼 Projects
+- 🔗 [RealVul-Online]([https://github.com/Mutasim0Hub/RealVul-Online) - Framework for detecting security vulnerabilities in web applications using deep learning
 - 🔗 [HexDetective](https://github.com/Mutasim0Hub/HexDetective) - 
 - 🔗 [ForensBrowse](https://github.com/Mutasim0Hub/ForensBrowse) - 
 - 🔗 [WebRecon](https://github.com/Mutasim0Hub/WebRecon) -
