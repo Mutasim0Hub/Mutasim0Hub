@@ -4,6 +4,7 @@ Cybersecurity Specialist | Web App Pentester | AI & Blockchain Enthusiast
 ---
 
 🚀 About Me
+
 Cybersecurity graduate with a strong interest in Web Application Security, Penetration Testing, Application Security, and Security Research.
 I am passionate about building innovative tech solutions that combine cybersecurity, AI, and blockchain. 
 I love working on real-world projects and learning new technologies every day.
