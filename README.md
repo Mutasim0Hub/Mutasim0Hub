@@ -4,23 +4,28 @@ Cybersecurity Specialist | Web App Pentester | AI & Blockchain Enthusiast
 ---
 
 🚀 About Me
+Cybersecurity graduate with a strong interest in Web Application Security, Penetration Testing, Application Security, and Security Research.
 I am passionate about building innovative tech solutions that combine cybersecurity, AI, and blockchain. 
-I love working on real-world projects, exploring smart contracts, and learning new technologies every day.
+I love working on real-world projects and learning new technologies every day.
+
+I have practical learning experience through cybersecurity labs and hands-on environments, including PortSwigger Web Security Academy, Try Hack Me,  Hack The Box and Hackerone. I also develop Python-based security tools and projects focused on web reconnaissance, digital forensics, and security analysis.
+
+My technical toolkit includes Python, Linux, Kali Linux, Burp Suite, OWASP ZAP, Nmap, Wireshark, and other security testing tools.
+
+I am continuously developing my technical skills, building practical security projects, and seeking opportunities to contribute to cybersecurity teams, application security projects, and security research.
 
 ---
 
 🛠️ Skills
 - **Cybersecurity:** Web App Penetration Testing, Ethical Hacking, Vulnerability Assessment  
 - **Programming & AI:** Python, Machine Learning, AI Projects  
-- **Blockchain:** Smart Contracts, Blockchain Development  
-- **Tools:** Git, GitHub, VS Code, Anaconda, Burp Suite, Metasploit ,Nmap ...etc
+- **Tools:** Git, GitHub, VS Code, Kali Linux, Burp Suite, Metasploit ,Nmap ...etc
 
 ---
 
 🌱 Currently Learning
 - Advanced AI & Machine Learning techniques  
 - Blockchain Security & Smart Contract Auditing  
-- DevSecOps Practices
 
 ---
 
@@ -38,17 +43,17 @@ I love working on real-world projects, exploring smart contracts, and learning n
 
 💼 Projects
 - 🔗 [RealVul-Online](https://github.com/Mutasim0Hub/RealVul-Online) - Framework for detecting security vulnerabilities in web applications using deep learning
-- 🔗 [HexDetective](https://github.com/Mutasim0Hub/HexDetective) - 
-- 🔗 [ForensBrowse](https://github.com/Mutasim0Hub/ForensBrowse) - 
-- 🔗 [WebRecon](https://github.com/Mutasim0Hub/WebRecon) -
-- 🔗 [PortScanHak](https://github.com/Mutasim0Hub/PortScanHak) -
-- 🔗 [LogHawk](https://github.com/Mutasim0Hub/LogHawk) -
-- 🔗 [PassHawk-Online](https://github.com/Mutasim0Hub/PassHawk-Online) -
-- 🔗 [PassHawk](https://github.com/Mutasim0Hub/PassHawk) -
-- 🔗 [NetWatch](https://github.com/Mutasim0Hub/NetWatch.git) -
-- 🔗 [cmd-risk-ml](https://github.com/Mutasim0Hub/cmd-risk-ml) -
-- 🔗 [Smart-Search-Tool](https://github.com/Mutasim0Hub/Smart-Search-Tool) -
+- 🔗 [HexDetective](https://github.com/Mutasim0Hub/HexDetective) - HexDetective – Digital File Analysis
+- 🔗 [ForensBrowse](https://github.com/Mutasim0Hub/ForensBrowse) - ForensBrowse – Browser Forensics
+- 🔗 [WebRecon](https://github.com/Mutasim0Hub/WebRecon) - WebRecon – Web Reconnaissance
+- 🔗 [PortScanHak](https://github.com/Mutasim0Hub/PortScanHak) -  PortScanHak – Network Port Scanner
+- 🔗 [LogHawk](https://github.com/Mutasim0Hub/LogHawk) -  LogHawk – Log Analysis
+- 🔗 [PassHawk-Online](https://github.com/Mutasim0Hub/PassHawk-Online) -  PassHawk-Online – Online Password Security
+- 🔗 [PassHawk](https://github.com/Mutasim0Hub/PassHawk) - PassHawk – Password Strength Analyzer
+- 🔗 [NetWatch](https://github.com/Mutasim0Hub/NetWatch.git) - NetWatch – Linux Network Monitor
+- 🔗 [cmd-risk-ml](https://github.com/Mutasim0Hub/cmd-risk-ml) -  cmd-risk-ml – AI Command Risk Detection
+- 🔗 [Smart-Search-Tool](https://github.com/Mutasim0Hub/Smart-Search-Tool) - Smart-Search-Tool – Smart Search Engine
 ---
 
 ⚡ Fun Fact
-I love combining **cybersecurity** with **AI** and exploring the **blockchain world**.
+I love combining **cybersecurity** with **AI**  With **Web Application Penetration Testing** and exploring the **blockchain world**.
