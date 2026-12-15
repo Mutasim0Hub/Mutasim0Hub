@@ -1,6 +1,6 @@
 👋 Hi, I'm Mutasim0Hub
 
-Cybersecurity Specialist | Web App Pentester | AI & Blockchain Enthusiast
+Cybersecurity Specialist | Web Application Penetration Testing | AI & Blockchain Enthusiast
 ---
 
 🚀 About Me
@@ -37,6 +37,7 @@ I am continuously developing my technical skills, building practical security pr
 ---
 
 📈 GitHub Stats
+
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mutasim0Hub&show_icons=true&theme=radical)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mutasim0Hub&layout=compact&theme=radical)
 
